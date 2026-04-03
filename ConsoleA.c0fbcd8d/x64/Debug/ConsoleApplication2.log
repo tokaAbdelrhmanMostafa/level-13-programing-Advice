@@ -1,0 +1,8 @@
+﻿  ConsoleApplication2.cpp
+D:\c++\ConsoleApplication2\clsString.h(18,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ConsoleApplication2.cpp')
+  
+D:\c++\ConsoleApplication2\clsQueueLine.h(63,24): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ConsoleApplication2.cpp')
+  
+  ConsoleApplication2.vcxproj -> D:\c++\ConsoleApplication2\x64\Debug\ConsoleApplication2.exe
